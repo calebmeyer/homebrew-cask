@@ -1,7 +1,7 @@
 cask "eclipse-dsl" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
+  version "4.42,2026-09"
   sha256 arm:   "18048a3bc5dd75246b343c9f7721bd580b990abe31f364db9072c1dbe5e3f17f",
          intel: "39535922e2b920e5697b9a12a54590d266a5349c38e9b76507060d9409c1da32"
 
