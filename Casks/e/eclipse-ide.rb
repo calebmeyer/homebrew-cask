@@ -1,7 +1,7 @@
 cask "eclipse-ide" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
+  version "4.42,2026-09"
   sha256 arm:   "940fa9fe7feee5d3cbb3aff3904944d81a5fadbefc48d069881f7e5073e5ebd1",
          intel: "f23deb3cf27c1d636c2fc656c7addc4458c695be7d0dea5ab0c9c08369457f06"
 
