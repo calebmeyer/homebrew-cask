@@ -1,7 +1,7 @@
 cask "eclipse-cpp" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
+  version "4.42,2026-09"
   sha256 arm:   "0c8dc7fdcdf9b49adb136a91088432aaa20e12fe267da2111c14fbce80ea467f",
          intel: "6c221fa477ecaaf1d371202593cd64b8f78cecc113f26cb560f1863c960247a2"
 
