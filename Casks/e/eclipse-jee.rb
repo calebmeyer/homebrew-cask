@@ -1,7 +1,7 @@
 cask "eclipse-jee" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
+  version "4.42,2026-09"
   sha256 arm:   "22de8232c406639290353f42c1dd91710598e8d528008a61f99734ff30d6372a",
          intel: "b0a68fea4bd0d5070aa2632ada5d91c3ba01722ade7a15ec26676e1c35815aaa"
 
