@@ -1,7 +1,7 @@
 cask "eclipse-php" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
+  version "4.42,2026-09"
   sha256 arm:   "520a459e34a3d3e811d9b0bfd300b3bab617884d0744d9b9adc0124f5d094334",
          intel: "7e14b1989284679874abcf4c45cbab3332deed3442e901c106d63a6458e21f8b"
 
