@@ -1,7 +1,7 @@
 cask "eclipse-modeling" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
+  version "4.42,2026-09"
   sha256 arm:   "fe452427b98071e90a2fe6a4e4b60c52f3b32754bbde515c9dd7debaeda69796",
          intel: "f27d635d492829a69c917960e38dadb5918d467cb71f82650cc41188487fc108"
 
